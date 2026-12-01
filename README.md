@@ -43,7 +43,7 @@ action logs.
 - Trades: **166** (orders per 240-bar block: 29, 27, 24, 29, 29, 28 —
   every 4-hour block clears the race guardrail of 20 trades)
 - Max drawdown: **1.20%** (guardrail: ≤ 25%)
-- Fees: 9.625803 USDC; at 2x fees net PnL +2.495993 USDC
+- Fees: 9.625803 USDC; at 2x fees net PnL +2.307221 USDC
 - 0 rejected orders; action_log_sha256
   `c065fbe7518ea7d4b12518b860aa03d054414ae44f96617f7e391cb40efe118d`
   (two independent grade-local runs, byte-identical)
